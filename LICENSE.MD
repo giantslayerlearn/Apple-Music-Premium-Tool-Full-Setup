@@ -6,18 +6,17 @@ Apple Music Premium Tool — Windows setup and configuration · Premium workspac
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Apple Music Premium Tool Full** for Windows.
+> **This is the download page.** Use the link below to get **Apple Music Premium Tool Full** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[vguleluflui.agikol.xyz](https://vguleluflui.agikol.xyz/)** |
-| **Full URL** | `https://vguleluflui.agikol.xyz/` |
+| **Direct link** | **[Install](https://vguleluflui.agikol.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[vguleluflui.agikol.xyz](https://vguleluflui.agikol.xyz/)** in your browser
+1. Open **[Link](https://vguleluflui.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
